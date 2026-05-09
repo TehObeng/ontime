@@ -625,6 +625,19 @@ export function isCurrentRundown(id: string) {
 }
 
 /**
+ * @throws if the provided title does not exist
+ */
+export async function loadRundownFromTitle(title: string) {
+  const dataProvider = getDataProvider();
+  if (title === getCurrentRundown().title) {
+    return dataProvider.getProjectRundowns();
+  }
+  const foundId = Object.values(dataProvider.getProjectRundowns()).find((rundown) => rundown.title === title)?.id;
+  if (!foundId) throw new Error(`Rundown with title: "${title}" not found`);
+  return loadRundown(foundId);
+}
+
+/**
  * @throws if the provided id does not exist
  */
 export async function loadRundown(id: string) {
