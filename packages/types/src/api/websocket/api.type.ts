@@ -142,6 +142,15 @@ export type OffsetmodeResponse = {
   payload: 'success';
 };
 
+export type RundownLoadAction = {
+  tag: 'rundown-load';
+  payload: { id: string } | { title: string };
+};
+export type RundownLoadResponse = {
+  tag: 'rundown-load';
+  payload: 'success';
+};
+
 export type ApiAction =
   | VersionAction
   | PollAction
@@ -156,7 +165,8 @@ export type ApiAction =
   | AddtimeAction
   | AuxtimerAction
   | ClientAction
-  | OffsetmodeAction;
+  | OffsetmodeAction
+  | RundownLoadAction;
 
 export type ApiResponse =
   | VersionResponse
@@ -172,6 +182,7 @@ export type ApiResponse =
   | AddtimeResponse
   | AuxtimerResponse
   | ClientResponse
-  | OffsetmodeResponse;
+  | OffsetmodeResponse
+  | RundownLoadResponse;
 
 export type ApiActionTag = ApiAction['tag'];
