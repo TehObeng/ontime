@@ -18,12 +18,12 @@ const {
 
 if (!isProduction) {
   console.log(`Electron running in ${env} environment`);
-  console.log(`Ontime server at ${nodePath}`);
+  console.log(`Event Danel server at ${nodePath}`);
   process.traceProcessWarnings = true;
 }
 
 /** Flag holds server loading state */
-let loaded = 'Ontime starting';
+let loaded = 'Event Danel starting';
 
 /**
  * Flag whether user has requested a quit
@@ -90,7 +90,7 @@ function appShutdown() {
 }
 
 /**
- * Sets Ontime window in focus
+ * Sets Event Danel window in focus
  */
 function bringToFront() {
   win.show();
@@ -221,15 +221,15 @@ app.whenReady().then(() => {
           if (typeof loaded === 'string') {
             tray.setToolTip(loaded);
           } else {
-            tray.setToolTip('Initialising error: please restart Ontime');
+            tray.setToolTip('Initialising error: please restart Event Danel');
           }
         })
         .catch((error) => {
-          console.log('ERROR: Ontime failed to reach server', error);
+          console.log('ERROR: Event Danel failed to reach server', error);
         });
     })
     .catch((error) => {
-      console.log('ERROR: Ontime failed to start', error);
+      console.log('ERROR: Event Danel failed to start', error);
     });
 
   /**

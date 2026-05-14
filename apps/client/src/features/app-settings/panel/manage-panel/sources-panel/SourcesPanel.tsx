@@ -236,7 +236,7 @@ export default function SourcesPanel() {
                   <h4 className={style.sourceTitle}>Synchronise with Google</h4>
                 </div>
                 <p className={style.sourceDescription}>
-                  Connect a Google account once, then load any sheet by ID and keep the import flow inside Ontime.
+                  Connect a Google account once, then load any sheet by ID and keep the import flow inside Event Danel.
                 </p>
                 <div className={style.sourceMeta}>Requires Google OAuth client credentials</div>
                 <Button variant='primary' size='large' fluid onClick={openGSheetFlow} disabled={hasFile !== 'none'}>

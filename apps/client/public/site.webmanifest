@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "short_name": "",
+  "name": "Event Danel",
+  "short_name": "Event Danel",
   "icons": [{ "src": "ontime-logo.png", "sizes": "295x295", "type": "image/png" }],
   "theme_color": "#2B5ABC",
   "background_color": "#101010",

@@ -51,7 +51,7 @@ function NavigationMenu({ isOpen, onClose }: NavigationMenuProps) {
         <RenameClientModal id={id} name={name} isOpen={isRenameOpen} onClose={handlers.close} />
         <Dialog.Popup className={style.drawer}>
           <div className={style.header}>
-            <Dialog.Title>Ontime</Dialog.Title>
+            <Dialog.Title>Event Danel</Dialog.Title>
             <IconButton variant='subtle-white' size='large' onClick={onClose}>
               <IoClose />
             </IconButton>

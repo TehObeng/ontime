@@ -292,8 +292,8 @@ export default function AutomationForm({ automation, onClose }: AutomationFormPr
       <div className={style.innerColumn}>
         <h3>Outputs</h3>
         <Info>
-          Automation outputs can be used to send data from Ontime to external software <br />
-          or to change properties of Ontime itself.
+          Automation outputs can be used to send data from Event Danel to external software <br />
+          or to change properties of Event Danel itself.
           <ExternalLink href={integrationsDocsUrl}>See the documentation for templates</ExternalLink>
         </Info>
 
@@ -417,7 +417,7 @@ export default function AutomationForm({ automation, onClose }: AutomationFormPr
               | undefined;
             return (
               <div key={output.id} className={style.outputCard}>
-                <Tag>Ontime action</Tag>
+                <Tag>Event Danel action</Tag>
                 <OntimeActionForm
                   value={output.action}
                   index={index}
@@ -451,7 +451,7 @@ export default function AutomationForm({ automation, onClose }: AutomationFormPr
             HTTP <IoAdd />
           </Button>
           <Button onClick={handleAddnewOntimeAction}>
-            Ontime action <IoAdd />
+            Event Danel action <IoAdd />
           </Button>
         </Panel.InlineElements>
       </div>

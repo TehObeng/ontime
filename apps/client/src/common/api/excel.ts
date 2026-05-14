@@ -74,7 +74,7 @@ export async function downloadAsExcel(rundownId: string, fileName?: string, requ
       responseType: 'blob',
     });
 
-    downloadBlob(response.data, `${fileName ?? 'Ontime_rundown'}.xlsx`);
+    downloadBlob(response.data, `${fileName ?? 'Event_Danel_rundown'}.xlsx`);
   } catch (error) {
     console.error('Error downloading file:', error);
   }

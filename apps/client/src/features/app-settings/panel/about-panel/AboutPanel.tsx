@@ -14,12 +14,12 @@ import AppVersion from './AppVersion';
 export default function AboutPanel() {
   return (
     <>
-      <Panel.Header>About Ontime</Panel.Header>
+      <Panel.Header>About Event Danel</Panel.Header>
       <Panel.Section>
         <Panel.Card>
-          <Panel.SubHeader>Ontime</Panel.SubHeader>
+          <Panel.SubHeader>Event Danel</Panel.SubHeader>
           <Panel.Paragraph>
-            Free, open-source software for managing rundowns and event timers
+            Free, open-source software for managing rundowns and event timers under the Event Danel brand
             <ExternalLink href={websiteUrl}>www.getontime.no</ExternalLink>
           </Panel.Paragraph>
           <Panel.Paragraph>
@@ -28,7 +28,7 @@ export default function AboutPanel() {
             <ExternalLink href={buyMeACoffeeUrl}>Buy Me a Coffee</ExternalLink>
           </Panel.Paragraph>
           <Panel.Paragraph>
-            If you are looking for an online version of Ontime, consider trying out our cloud service
+            If you are looking for an online version of Event Danel, consider trying out our cloud service
             <ExternalLink href={websiteUrl}>www.getontime.no</ExternalLink>
           </Panel.Paragraph>
         </Panel.Card>

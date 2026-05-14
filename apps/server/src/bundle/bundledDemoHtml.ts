@@ -5,7 +5,7 @@ export const defaultDemoHtml = `<!doctype html>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>ontime demo</title>
+    <title>Event Danel demo</title>
     <style>
       body {
         margin: 0;
@@ -106,10 +106,10 @@ export const defaultDemoHtml = `<!doctype html>
       <div class="logo-title">
         <img
           src="https://www.getontime.no/images/icons/ontime-logo.png"
-          alt="Ontime logo"
+          alt="Event Danel logo"
           onerror="this.style.display = 'none'"
         />
-        <h1 class="title">Ontime demo</h1>
+        <h1 class="title">Event Danel demo</h1>
       </div>
       <div>
         <span>Last message received at</span>

@@ -60,14 +60,14 @@ export default function Welcome({ onClose }: WelcomeProps) {
         <div className={style.sections}>
           <div className={style.about}>
             <img src='ontime-logo.png' alt='ontime' className={style.logo} />
-            <div>Ontime v{appVersion}</div>
+            <div>Event Danel v{appVersion}</div>
             <ExternalLink href={websiteUrl}>Website</ExternalLink>
             <ExternalLink href={documentationUrl}>Read the docs</ExternalLink>
             <ExternalLink href={discordUrl}>Discord server</ExternalLink>
           </div>
           <div className={style.column}>
             <div className={style.header}>
-              Welcome to Ontime
+              Welcome to Event Danel
               <IconButton aria-label='close welcome modal' variant='subtle-white' onClick={() => onClose()}>
                 <IoClose />
               </IconButton>

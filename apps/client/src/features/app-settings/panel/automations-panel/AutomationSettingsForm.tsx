@@ -89,9 +89,9 @@ export default function AutomationSettingsForm({
 
       <Panel.Section>
         <Info>
-          <p>Control Ontime and share its data with external systems in your workflow.</p>
-          <p>- Automations allow Ontime to send its data on lifecycle triggers.</p>
-          <p>- OSC Input tells Ontime to listen to messages on the specific port.</p>
+          <p>Control Event Danel and share its data with external systems in your workflow.</p>
+          <p>- Automations allow Event Danel to send its data on lifecycle triggers.</p>
+          <p>- OSC Input tells Event Danel to listen to messages on the specific port.</p>
           <br />
           <ExternalLink href={oscApiDocsUrl}>See the docs</ExternalLink>
         </Info>
@@ -117,8 +117,8 @@ export default function AutomationSettingsForm({
               }
               description={
                 automationState === false
-                  ? 'Automations are OFF. Triggers stay configured, but Ontime will not send messages.'
-                  : 'Allow Ontime to send messages on lifecycle triggers'
+                  ? 'Automations are OFF. Triggers stay configured, but Event Danel will not send messages.'
+                  : 'Allow Event Danel to send messages on lifecycle triggers'
               }
               descriptionTone={automationState === false ? 'warning' : 'default'}
               error={errors.enabledAutomations?.message}
@@ -146,8 +146,8 @@ export default function AutomationSettingsForm({
               }
               description={
                 oscInputState === false
-                  ? 'OSC input is OFF. Ontime will not listen for incoming OSC control messages.'
-                  : 'Allow control of Ontime through OSC'
+                  ? 'OSC input is OFF. Event Danel will not listen for incoming OSC control messages.'
+                  : 'Allow control of Event Danel through OSC'
               }
               descriptionTone={oscInputState === false ? 'warning' : 'default'}
               error={errors.enabledOscIn?.message}

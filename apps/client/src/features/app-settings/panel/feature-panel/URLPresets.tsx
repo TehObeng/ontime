@@ -41,7 +41,7 @@ export default function URLPresets() {
         <Panel.Divider />
         <Panel.Section>
           <Info>
-            URL presets are user pre-defined aliases to Ontime URLs.
+            URL presets are user pre-defined aliases to Event Danel URLs.
             <br />
             This URL can contain full configuration including parameters, or simply route to a specific view.
             <br />

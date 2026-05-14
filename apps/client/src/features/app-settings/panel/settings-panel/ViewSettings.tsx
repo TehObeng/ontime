@@ -83,7 +83,7 @@ export default function ViewSettings() {
         </Panel.SubHeader>
         <Panel.Divider />
         <Info>
-          You can customise the styles applied to Ontime views by providing overriding CSS rules.
+          You can customise the styles applied to Event Danel views by providing overriding CSS rules.
           <br />
           <ExternalLink href={cssOverrideDocsUrl}>See the docs</ExternalLink>
         </Info>
@@ -102,7 +102,7 @@ export default function ViewSettings() {
                 }
                 description={
                   overrideStylesEnabled
-                    ? 'CSS override is ON. Ontime views will use the custom override stylesheet.'
+                    ? 'CSS override is ON. Event Danel views will use the custom override stylesheet.'
                     : 'Enables overriding view styles with custom stylesheet'
                 }
                 descriptionTone={overrideStylesEnabled ? 'warning' : 'default'}

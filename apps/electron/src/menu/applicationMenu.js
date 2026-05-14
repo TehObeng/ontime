@@ -45,11 +45,11 @@ function getApplicationMenu(askToQuit, clientUrl, serverUrl, redirectWindow, sho
  */
 function makeMacMenu(askToQuit) {
   return {
-    label: 'Ontime',
+    label: 'Event Danel',
     submenu: [
-      { role: 'about', label: 'About Ontime' },
+      { role: 'about', label: 'About Event Danel' },
       { type: 'separator' },
-      { role: 'hide', label: 'Hide Ontime' },
+      { role: 'hide', label: 'Hide Event Danel' },
       { role: 'hideOthers' },
       { role: 'unhide' },
       { type: 'separator' },
@@ -303,7 +303,7 @@ function makeHelpMenu(redirectWindow) {
     role: 'help',
     submenu: [
       {
-        label: `Ontime ${releaseTag}`,
+        label: `Event Danel ${releaseTag}`,
         click: () => redirectWindow('/editor?settings=about'),
       },
       {

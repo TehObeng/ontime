@@ -45,13 +45,13 @@ import { clearUploadfolder } from './utils/upload.js';
 import { withTimeout } from './utils/withTimeout.js';
 
 console.log('\n');
-consoleHighlight(`Starting Ontime version ${ONTIME_VERSION}`);
+consoleHighlight(`Starting Event Danel version ${ONTIME_VERSION}`);
 
 const canLog = isProduction;
 if (!canLog) {
-  console.log(`Ontime running in ${environment} environment`);
-  console.log(`Ontime source directory at ${srcDir.root} `);
-  console.log(`Ontime public directory at ${publicDir.root} `);
+  console.log(`Event Danel running in ${environment} environment`);
+  console.log(`Event Danel source directory at ${srcDir.root} `);
+  console.log(`Event Danel public directory at ${publicDir.root} `);
 }
 
 /**
@@ -175,7 +175,7 @@ export const initAssets = async (escalateErrorFn?: (error: string, unrecoverable
   populateTranslation();
   await populateDemo();
   const project = await initialiseProject();
-  logger.info(LogOrigin.Server, `Initialised Ontime with ${project}`);
+  logger.info(LogOrigin.Server, `Initialised Event Danel with ${project}`);
 };
 
 /**
@@ -239,7 +239,7 @@ export const startServer = async (): Promise<{ message: string; serverPort: numb
     consoleSuccess(`Network: http://${address}:${resultPort}${prefix}/editor`);
   }
 
-  const returnMessage = `Ontime is listening on port ${resultPort}`;
+  const returnMessage = `Event Danel is listening on port ${resultPort}`;
   logger.info(LogOrigin.Server, returnMessage);
 
   return {
@@ -303,7 +303,7 @@ const shutdownTimeout = 4_000; // 4 seconds
 
 async function performShutdown(exitCode: number): Promise<void> {
   isShuttingDown = true;
-  consoleHighlight(`Ontime shutting down with code ${exitCode}`);
+  consoleHighlight(`Event Danel shutting down with code ${exitCode}`);
 
   // if shutdown takes longer than 10 seconds, force exit to avoid hanging processes
   const forceExitTimer = setTimeout(() => {
@@ -346,7 +346,7 @@ async function performShutdown(exitCode: number): Promise<void> {
   }
 }
 
-process.on('exit', (code) => consoleHighlight(`Ontime shutdown with code: ${code}`));
+process.on('exit', (code) => consoleHighlight(`Event Danel shutdown with code: ${code}`));
 
 process.on('unhandledRejection', async (error) => {
   if (!isProduction && error instanceof Error && error.stack) {

@@ -21,32 +21,32 @@ export default function ShutdownPanel() {
 
   return (
     <>
-      <Panel.Header>Shutdown Ontime</Panel.Header>
+      <Panel.Header>Shutdown Event Danel</Panel.Header>
       <Panel.Section>
         {isOntimeCloud ? (
           <Panel.Highlight>
-            For security reasons, shutting down the server must be done from the Ontime Cloud dashboard.
+            For security reasons, shutting down the server must be done from the Event Danel Cloud dashboard.
           </Panel.Highlight>
         ) : (
           <Panel.Paragraph>
-            This will shutdown the Ontime server. <br />
+            This will shutdown the Event Danel server. <br />
             The runtime state will be lost, but your project is kept for next time.
           </Panel.Paragraph>
         )}
         <Button variant='destructive' onClick={handler.open} disabled={!(isElectron || isLocalhost)}>
-          Shutdown ontime
+          Shutdown Event Danel
         </Button>
         {!canShutdown && (
-          <Panel.Description>Note: Ontime can only be shutdown from the machine it is running in.</Panel.Description>
+          <Panel.Description>Note: Event Danel can only be shutdown from the machine it is running on.</Panel.Description>
         )}
         <Dialog
           isOpen={isOpen}
-          title='Shutdown Ontime'
+          title='Shutdown Event Danel'
           showCloseButton
           onClose={handler.close}
           bodyElements={
             <Panel.Paragraph>
-              This will shutdown the Ontime server. <br /> Are you sure?
+              This will shutdown the Event Danel server. <br /> Are you sure?
             </Panel.Paragraph>
           }
           footerElements={

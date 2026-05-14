@@ -58,7 +58,7 @@ export default function ClientList() {
         />
       )}
       <Panel.Section>
-        <Panel.Title>Ontime Clients ({ontimeClients.length})</Panel.Title>
+        <Panel.Title>Event Danel Clients ({ontimeClients.length})</Panel.Title>
         <Panel.Table>
           <thead>
             <tr>

@@ -9,7 +9,7 @@ export default function AppVersion() {
   if (isError) {
     return (
       <Panel.Paragraph>
-        {`You are currently using Ontime version ${appVersion}`}
+        {`You are currently using Event Danel version ${appVersion}`}
         <Panel.Error>Could not fetch version information</Panel.Error>
       </Panel.Paragraph>
     );
@@ -18,7 +18,7 @@ export default function AppVersion() {
   if (data.hasUpdates) {
     return (
       <Panel.Paragraph>
-        {`You are currently using Ontime version ${appVersion}.`}
+        {`You are currently using Event Danel version ${appVersion}.`}
         <br />
         <br />
         {`A new version ${data.version} is available.`} <br />
@@ -31,5 +31,5 @@ export default function AppVersion() {
     );
   }
 
-  return <Panel.Paragraph>{`You are currently using the latest version of Ontime: ${appVersion}`}</Panel.Paragraph>;
+  return <Panel.Paragraph>{`You are currently using the latest version of Event Danel: ${appVersion}`}</Panel.Paragraph>;
 }

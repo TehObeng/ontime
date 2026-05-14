@@ -109,7 +109,7 @@ export default function URLPresetForm({ urlPreset, onClose }: URLPresetFormProps
     >
       <input hidden name='enabled' value='true' />
 
-      <div>1. Enter URL and let Ontime generate the preset options</div>
+      <div>1. Enter URL and let Event Danel generate the preset options</div>
       <Panel.InlineElements>
         <div>
           <Panel.Description>Alias</Panel.Description>

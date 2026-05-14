@@ -173,7 +173,7 @@ export default function GenerateLinkForm({ hostOptions, pathOptions, presets, is
               <Panel.ListItem>
                 <Panel.Field
                   title='Host IP'
-                  description={`Which IP address will be used${isOntimeCloud ? ' (not applicable in Ontime Cloud)' : ''}`}
+                  description={`Which IP address will be used${isOntimeCloud ? ' (not applicable in Event Danel Cloud)' : ''}`}
                 />
                 <Select
                   options={hostOptions}
@@ -189,7 +189,7 @@ export default function GenerateLinkForm({ hostOptions, pathOptions, presets, is
               <input type='hidden' value={watch('path')} />
             ) : (
               <Panel.ListItem>
-                <Panel.Field title='Ontime view' description='Which view or preset will the link point to' />
+                <Panel.Field title='Event Danel view' description='Which view or preset will the link point to' />
                 <Select
                   options={pathOptions}
                   value={watch('path')}

@@ -31,7 +31,7 @@ export default function PinPage({ permission, handleValidation }: PropsWithChild
 
   return (
     <div className={style.container}>
-      {`Ontime ${permission}`}
+      {`Event Danel ${permission}`}
       <form
         onSubmit={(event) => {
           event.preventDefault();

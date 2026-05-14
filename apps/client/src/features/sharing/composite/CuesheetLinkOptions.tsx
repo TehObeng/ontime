@@ -136,7 +136,7 @@ export default function CuesheetLinkOptions({ readRef, writeRef }: CuesheetLinkO
       </div>
       <div className={style.twoCols}>
         <div className={style.grid}>
-          <Panel.Description>Ontime columns</Panel.Description>
+          <Panel.Description>Event Danel columns</Panel.Description>
           <Panel.Description>Read</Panel.Description>
           <Panel.Description>Write</Panel.Description>
           {cuesheetDefaultColumns.map((column) => (

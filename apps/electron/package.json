@@ -2,7 +2,7 @@
   "name": "ontime-electron",
   "version": "4.7.0",
   "author": "Carlos Valente",
-  "description": "Time keeping for live events",
+  "description": "Event Danel - time keeping for live events",
   "repository": "https://github.com/cpvalente/ontime",
   "keywords": [
     "ontime",
@@ -25,7 +25,7 @@
     "dist-linux": "electron-builder --publish=never --linux"
   },
   "build": {
-    "productName": "ontime",
+    "productName": "Event Danel",
     "appId": "no.lightdev.ontime",
     "asar": true,
     "dmg": {
